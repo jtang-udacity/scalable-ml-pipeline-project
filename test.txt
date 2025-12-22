@@ -1,1 +1,0 @@
-This is to check Git actions are working as expected.
